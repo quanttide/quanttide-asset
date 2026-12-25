@@ -4,6 +4,7 @@
 
 ### 变更
 
+- 移出重复技能 `.agents/skills/devops-{commit,release}`：唯一正本在 qtcloud-github 仓 `assets/skills/qtcloud-github-{commit,release}/`
 - 实验室子模块改名：`examples/default` → `examples/quanttide-asset-lab`（仓 quanttide-laboratory-of-asset-management → quanttide-asset-lab）
 
 
